@@ -1,0 +1,15 @@
+[package]
+name = "datafusion_bug"
+version = "0.1.0"
+edition = "2021"
+
+[workspace]
+
+[[bin]]
+name = "datafusion_struct_bug"
+path = "src/main.rs"
+
+[dependencies]
+tokio = { version = "1.0", features = ["full"] }
+arrow = "55.0"
+datafusion = "49.0"
